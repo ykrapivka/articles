@@ -15,11 +15,29 @@ const theme = createTheme({
       fontSize: '2.5rem',
       fontWeight: 500,
       lineHeight: '100%',
+      '@media (max-width:600px)': {
+        fontSize: '1.75rem',
+      },
     },
     h2: {
       fontSize: '1.5rem',
       fontWeight: 400,
       lineHeight: '100%',
+      '@media (max-width:600px)': {
+        fontSize: '1.25rem',
+      },
+    },
+    h3: {
+      fontSize: '2rem',
+      '@media (max-width:600px)': {
+        fontSize: '1.5rem',
+      },
+    },
+    body1: {
+      fontSize: '1rem',
+      '@media (max-width:600px)': {
+        fontSize: '0.875rem',
+      },
     },
   },
   components: {
