@@ -35,7 +35,7 @@ export const HomePage = () => {
       .map(item => item.article);
   }, [articles, filterQuery]);
 
-  const handlePageChange = (event: React.ChangeEvent<unknown>, value: number) => {
+  const handlePageChange = (_event: React.ChangeEvent<unknown>, value: number) => {
 
     const params = new URLSearchParams(searchParams);
     params.set('page', value.toString());
