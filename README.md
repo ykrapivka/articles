@@ -2,6 +2,8 @@
 
 A modern, responsive web application for browsing and searching spaceflight news articles. Built with React, TypeScript, and Material UI, focusing on performance and user experience.
 
+live version: https://tangerine-moxie-b883f4.netlify.app/
+
 ## Features
 
 - **Browse Articles**: View a curated list of the latest retrieved from the [Spaceflight News API](https://api.spaceflightnewsapi.net/v4/docs/).
