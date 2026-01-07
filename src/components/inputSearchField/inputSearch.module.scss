@@ -1,0 +1,51 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 40px;
+  width: 600px;
+  max-width: 100%;
+}
+
+.label {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+  color: #363636;
+}
+
+.inputWrapper {
+  background: #FFFFFF;
+  border: 1px solid #EAEAEA;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.05);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  padding: 13px 20px;
+  gap: 20px;
+  transition: all 0.3s ease;
+
+  &:focus-within {
+    border-color: #575757; // slightly darker border on focus
+  }
+}
+
+.icon {
+  color: #575757;
+}
+
+.input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  line-height: 150%;
+  color: #575757;
+
+  &::placeholder {
+    color: #575757;
+    opacity: 0.6;
+  }
+}
